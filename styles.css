@@ -1,51 +1,47 @@
-body {
-font-family: Arial, sans-serif;
-margin: 0;
-background-color: #f8f5f7;
-color: #333;
+.seccion-candidatos {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 25px;
 }
 
-header {
-background-color: #8A1538;
-color: white;
-padding: 30px;
-text-align: center;
+.contenedor-candidatos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
 }
 
-main {
-padding: 25px;
-max-width: 900px;
-margin: auto;
+.tarjeta-candidato {
+  border: 1px solid #ddd;
+  border-left: 5px solid #8A1538;
+  border-radius: 10px;
+  padding: 18px;
+  background-color: #fff;
 }
 
-section {
-background-color: white;
-margin-bottom: 20px;
-padding: 20px;
-border-left: 5px solid #C2185B;
-border-radius: 8px;
+.tarjeta-candidato h3 {
+  color: #8A1538;
 }
 
-h1,
-h2 {
-margin-top: 0;
+.tarjeta-candidato button {
+  margin-top: 10px;
+  background-color: #8A1538;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
-button {
-background-color: #8A1538;
-color: white;
-border: none;
-padding: 12px 18px;
-border-radius: 6px;
-cursor: pointer;
+.tarjeta-candidato button:hover {
+  background-color: #C2185B;
 }
 
-button:hover {
-background-color: #6f102d;
-}
-
-footer {
-text-align: center;
-padding: 15px;
-background-color: #eee;
+.detalle-perfil {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #F9EEF3;
+  border-left: 5px solid #C2185B;
+  border-radius: 8px;
 }

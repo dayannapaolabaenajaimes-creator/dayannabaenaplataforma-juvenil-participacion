@@ -1,56 +1,38 @@
-<!doctype html>
-<html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Plataforma Juvenil de Participación</title>
-    <style>
-      body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;padding:20px;background:#f7f7fb;color:#111}
-      .container{max-width:900px;margin:0 auto}
-      header h1{margin:0 0 8px;font-size:28px}
-      main{background:#fff;padding:20px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-      section{margin-bottom:18px}
-      h2{margin:0 0 8px;font-size:18px}
-      p{margin:0 0 10px;line-height:1.5}
-      .notice{background:#fff7e6;border-left:4px solid #ffb74d;padding:10px;border-radius:4px}
-      .meta{font-size:13px;color:#666}
-      .btn{display:inline-block;margin-top:8px;padding:8px 12px;background:#2b6cb0;color:#fff;border-radius:6px;text-decoration:none}
-    </style>
-  </head>
-  <body>
-    <div class="container">
-      <header>
-        <h1>Plataforma Juvenil de Participación</h1>
-      </header>
+<section class="seccion-candidatos">
+  <h2>Perfiles de participación</h2>
 
-      <main>
-        <section>
-          <h2>Plataforma Juvenil de Participación</h2>
-          <p>Proyecto académico para aprender participación juvenil, transparencia, control ciudadano y trazabilidad mediante herramientas digitales.</p>
-        </section>
+  <p>
+    Esta sección presenta perfiles ficticios creados con fines pedagógicos.
+    No corresponde a una elección real y no debe usar datos personales reales.
+  </p>
 
-        <section>
-          <h2>Propósito del proyecto</h2>
-          <p>Esta plataforma se construirá progresivamente como ejercicio pedagógico para comprender cómo la tecnología puede apoyar procesos comunitarios de participación y organización.</p>
-        </section>
+  <div class="contenedor-candidatos">
 
-        <section>
-          <h2>Advertencia pedagógica</h2>
-          <div class="notice">
-            <p>Este proyecto no corresponde a una elección real, no recolecta datos personales reales y no debe utilizarse para hacer acusaciones.</p>
-          </div>
-        </section>
+    <article class="tarjeta-candidato">
+      <h3>Perfil Transparencia Juvenil</h3>
+      <p><strong>Rol:</strong> Candidato pedagógico</p>
+      <p><strong>Propuesta:</strong> Promover información clara, participación juvenil y trazabilidad en los procesos comunitarios.</p>
+      <p><strong>Estado:</strong> Perfil de práctica académica</p>
+      <button class="btnPerfil" data-perfil="Transparencia Juvenil">Ver información</button>
+    </article>
 
-        <section>
-          <h2>Clase 27</h2>
-          <p>En esta clase se mejora la estructura visual del proyecto y se conectan los archivos HTML, CSS y JavaScript.</p>
-          <a class="btn" href="#">Ver mensaje de la clase</a>
-        </section>
+    <article class="tarjeta-candidato">
+      <h3>Perfil Comunidad Digital</h3>
+      <p><strong>Rol:</strong> Candidato pedagógico</p>
+      <p><strong>Propuesta:</strong> Fortalecer el uso responsable de herramientas digitales para la organización comunitaria.</p>
+      <p><strong>Estado:</strong> Perfil de práctica académica</p>
+      <button class="btnPerfil" data-perfil="Comunidad Digital">Ver información</button>
+    </article>
 
-        <footer class="meta">
-          <p>Programadores para la Paz - Módulo 3</p>
-        </footer>
-      </main>
-    </div>
-  </body>
-</html>cs
+    <article class="tarjeta-candidato">
+      <h3>Perfil Derechos y Participación</h3>
+      <p><strong>Rol:</strong> Candidato pedagógico</p>
+      <p><strong>Propuesta:</strong> Impulsar el cuidado de datos y la participación informada.</p>
+      <p><strong>Estado:</strong> Perfil de práctica académica</p>
+      <button class="btnPerfil" data-perfil="Derechos y Participación">Ver información</button>
+    </article>
+
+  </div>
+
+  <div id="detallePerfil" class="detalle-perfil"></div>
+</section>
